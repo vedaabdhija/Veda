@@ -1,64 +1,58 @@
-<header>
+Will it Rain on My Parade?
+This is a web application for the NASA Space Apps Challenge. It provides long-range, probabilistic weather forecasts using a Python Flask backend and a pure HTML/CSS/JS frontend.
 
-<!--
-  <<< Author notes: Course header >>>
-  Include a 1280×640 image, course title in sentence case, and a concise description in emphasis.
-  In your repository settings: enable template repository, add your 1280×640 social image, auto delete head branches.
-  Add your open source license, GitHub uses MIT license.
--->
+Project Structure
+/backend: Contains the Flask server (app.py) and its dependencies (requirements.txt).
 
-# Introduction to GitHub
+/frontend: Contains the user-facing application (index.html).
 
-_Get started using GitHub in less than an hour._
+README.md: This file.
 
-</header>
+How to Run the Project
+You need to run the backend server first, and then open the frontend file in your browser.
 
-<!--
-  <<< Author notes: Finish >>>
-  Review what we learned, ask for feedback, provide next steps.
--->
+Prerequisites
+Python 3.6+
 
-## Finish
+pip (Python package installer)
 
-_Congratulations, you've completed this course and joined the world of developers!_
+Step 1: Run the Backend Server
+Navigate to the backend directory:
+Open your terminal or command prompt and change into the backend folder.
 
-<img src=https://octodex.github.com/images/collabocats.jpg alt=celebrate width=300 align=right>
+cd path/to/your/project/backend
 
-Here's a recap of your accomplishments:
+(Recommended) Create and activate a virtual environment:
+This keeps your project's dependencies isolated.
 
-- You learned about GitHub, repositories, branches, commits, and pull requests.
-- You created a branch, a commit, and a pull request.
-- You merged a pull request.
-- You made your first contribution! :tada:
+# For macOS/Linux
+python3 -m venv venv
+source venv/bin/activate
 
-### What's next?
+# For Windows
+python -m venv venv
+venv\Scripts\activate
 
-If you'd like to make a profile README, use the quickstart instructions below or follow the instructions in the [Managing your profile README](https://docs.github.com/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme) article.
+Install the required packages:
+Use pip to install Flask and Flask-Cors from the requirements.txt file.
 
-1. Make a new public repository with a name that matches your GitHub username.
-2. Create a file named `README.md` in its root. The "root" means not inside any folder in your repository.
-3. Edit the contents of the `README.md` file.
-4. If you created a new branch for your file, open and merge a pull request on your branch.
-5. Lastly, we'd love to hear what you thought of this course [in our discussion board](https://github.com/orgs/skills/discussions/categories/introduction-to-github).
+pip install -r requirements.txt
 
-Check out these resources to learn more or get involved:
+Start the Flask server:
+Run the app.py script.
 
-- Are you a student? Check out the [Student Developer Pack](https://education.github.com/pack).
-- [Take another GitHub Skills course](https://github.com/skills).
-- [Read the GitHub Getting Started docs](https://docs.github.com/en/get-started).
-- To find projects to contribute to, check out [GitHub Explore](https://github.com/explore).
+python app.py
 
-<footer>
+You should see output indicating that the server is running, something like:
+* Running on http://127.0.0.1:5000
 
-<!--
-  <<< Author notes: Footer >>>
-  Add a link to get support, GitHub status page, code of conduct, license link.
--->
+Leave this terminal window open! This is your server. If you close it, the backend will stop.
 
----
+Step 2: Run the Frontend Application
+Open the HTML file:
+Navigate to the frontend folder on your computer.
 
-Get help: [Post in our discussion board](https://github.com/orgs/skills/discussions/categories/introduction-to-github) &bull; [Review the GitHub status page](https://www.githubstatus.com/)
+Double-click the index.html file. This will open it in your default web browser.
 
-&copy; 2024 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
-
-</footer>
+Step 3: Use the Application
+You can now use the application in your browser. When you click "Predict Weather", the frontend will send a request to your locally running backend server and display the results.
